@@ -11,14 +11,14 @@ Example request: `http://thronebutt.local/search/?q=Kiss-Shot&json`
 
 Example result: 
 
-`[`
-    `{`
-        `"name": "Kiss-Shot",`
-        `"id": 2,`
-        `"steamid": 76561198054979849,`
-        `"avatar_url":"https:\/\/steamcdn-a.akamaihd.net\/steamcommunity\/public\/images\/avatars\/e9\/e9e7db222281b3fbd97836331cdef0fde2f4222c.jpg"`
-    `}`
-`]`
+    [
+            {
+                "name": "Kiss-Shot",
+                "id": 2,
+                "steamid": 76561198054979849,
+                "avatar_url":"https:\/\/steamcdn-a.akamaihd.net\/steamcommunity\/public\/images\/avatars\/e9\/e9e7db222281b3fbd97836331cdef0fde2f4222c.jpg"
+            }
+    ]
 
 Note that unlike the regular version of the search, the API will not automatically redirect you to a profile if it's the only result found.
 
