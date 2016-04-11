@@ -7,7 +7,7 @@ The result will be an array of Javascript objects with the following parameters:
 * `steamid` - Player's Steam ID
 * `avatar_url` - Player's Steam avatar URL.
 
-Example request: `http://thronebutt.local/search/?q=Kiss-Shot&json`
+Example request: `http://thronebutt.com/search/?q=Kiss-Shot&json`
 
 Example result: 
 
